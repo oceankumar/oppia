@@ -266,6 +266,11 @@
       "framework": "puppeteer"
     },
     {
+      "name": "logged-out-user/open-and-close-language-menu",
+      "module": "core/tests/playwright-acceptance-tests/specs/logged-out-user/open-and-close-language-menu.spec.ts",
+      "framework": "playwright"
+    },
+    {
       "name": "logged-out-user/click-all-links-in-oppia-footer",
       "module": "core/tests/playwright-acceptance-tests/specs/logged-out-user/click-all-links-in-oppia-footer.spec.ts",
       "framework": "playwright"

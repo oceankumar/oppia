@@ -446,6 +446,12 @@
 .oppia-top-navigation-bar .oppia-navbar-clickable-dropdown:hover ul.dropdown-menu {
   display: block;
 }
+@media (hover: none) {
+  /* Sticky hover can reveal a closed language dropdown on touch devices. */
+  .oppia-top-navigation-bar .oppia-navbar-clickable-dropdown:not(.show):hover ul.language-dropdown:not(.show) {
+    display: none;
+  }
+}
 .oppia-top-navigation-bar .oppia-navbar-menu:hover {
   opacity: 1;
 }
